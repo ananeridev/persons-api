@@ -170,5 +170,4 @@ The database is automatically populated with the following data:
   { "id": 12, "firstName": "Loise", "lastName": "Lane" },
   { "id": 13, "firstName": "Luke", "lastName": "Skywalker" }
 ]
-```# persons-app
-# persons-api
+```

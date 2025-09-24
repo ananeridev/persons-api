@@ -33,7 +33,6 @@ describe('PersonController', () => {
   });
 
   afterEach(() => {
-    // Restore console.error after each test
     if (consoleErrorSpy) {
       consoleErrorSpy.mockRestore();
     }

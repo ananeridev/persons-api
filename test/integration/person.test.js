@@ -286,7 +286,6 @@ describe('Person API Integration Tests', () => {
 
   describe('Database Performance Tests', () => {
     it('should handle large dataset efficiently', async () => {
-      // Create 100 additional persons for performance testing
       const persons = [];
       for (let i = 0; i < 100; i++) {
         persons.push({
